@@ -24,7 +24,8 @@ SCORE_OVER = "end"
 SUCCESS_HOLD_S = 1.0
 TOP = TABLE_TOP[SCENE]
 INSTRUCTION = ("Titrate the acid in the flask with the burette to the first permanent pink: swirl the flask while "
-               "you add the titrant, and close the stopcock as soon as the pink colour stays.")
+               "you add the titrant, and close the stopcock as soon as the pink colour stays. Do not let the flask "
+               "touch the burette tip, and let no titrant fall outside the flask.")
 
 # -- layout (env frame: x forward, y left, z up; m) ------------------------------------------------------------------
 BUR_XY = (0.30, 0.0)  # burette axis
